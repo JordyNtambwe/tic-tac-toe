@@ -6,9 +6,9 @@ function gameBoard() {
 
   // this creates a 2d array for the gameboard
   for (let i = 0; i < rows; i++) {
-    board[i] = [];
+    board[i] = []; // create a new row array at index 1
     for (let j = 0; j < columns; j++) {
-      board[i].push(openSquare());
+      board[i].push(openSquare()); // this fills each row with 3 squares
     };
   };
 
@@ -26,7 +26,7 @@ function gameBoard() {
   };
   // prints board to the console
   const printBoard = () => {
-    const boardWithSquareValues = board.map((row) => row.map((square) => square.getValue()));
+    const boardWithSquareValues = board.map((row) => row.map((square) => square.getValue())); // loops through each row and every square in that row and replaces the object with its current value
     console.log(boardWithSquareValues);
   };
 
